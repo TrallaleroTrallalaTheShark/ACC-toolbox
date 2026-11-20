@@ -1,0 +1,10 @@
+# Cursor AI Rules for ACC-toolbox
+
+You are working on the internal Accounting Web Portal (`ACC-toolbox`).
+
+## MANDATORY WORKFLOW RULES:
+1. **Always read `AGENTS.md` first**: Contains architecture, active tools, and coding guidelines.
+2. **Never delete user financial files**: `Thu__chi_tien.xlsx`, `Hóa đơn đầu vào/`, `D:\Phiếu Báo Nợ\`.
+3. **Windows & UTF-8**: Always ensure UTF-8 encoding when writing files and scripts.
+4. **MANDATORY CHANGELOG UPDATE**: Whenever you make any changes to the codebase (edit code, add features, refactor, or delete files), you **MUST** update `CHANGELOG.md` with a bulleted summary under today's date before finishing your response.
+5. **Sync with Git**: Remind the user to run `day_len_github.bat` or commit clean changes.

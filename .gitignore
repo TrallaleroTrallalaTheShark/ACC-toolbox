@@ -1,0 +1,55 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# App cache & local data
+.cache/
+*.log
+streamlit_server.log
+
+# Backup & temporary files
+*.bak
+*.tmp
+*.temp
+*~
+~$*.xlsx
+~$*.xls
+scratch/
+
+# Streamlit secrets (nếu có sau này)
+.streamlit/secrets.toml
+
+# File cấu hình riêng chứa mật khẩu / API key (dùng cau_hinh.mau.bat làm mẫu)
+cau_hinh.bat
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Deployment scripts & logs
+day_len_github.bat
+*.bat.log
+
+# Media wallpapers (video files)
+static/*.mp4
+static/*.webm
+static/*.mov
+static/*.mkv
+wallpaper/*.mp4
+wallpaper/*.webm
+wallpaper/*.mov
+wallpaper/*.mkv
+
+tools/guid_taikhoan.json
+tools/invoice_directory.json
+tools/partner_directory.json
